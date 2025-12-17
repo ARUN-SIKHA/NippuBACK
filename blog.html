@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NippuKoodi — Insights</title>
+
+  <link rel="icon" type="image/png" sizes="32x32" href="logo.png" />
+  <link rel="stylesheet" href="style.css?v=1005" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body data-animate>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="NippuKoodi Home">
+      <img class="brand-logo" src="logo.png" alt="NippuKoodi logo" />
+      <span class="brand-text">NippuKoodi</span>
+    </a>
+
+    <nav class="nav" id="siteNav" aria-label="Main navigation">
+      <!-- Primary links (kept visible on desktop) -->
+      <a href="index.html#about">About</a>
+      <a href="index.html#why">Why</a>
+      <a href="index.html#services">Services</a>
+      <a href="index.html#how">How It Works</a>
+      <a href="index.html#testimonials">Testimonials</a>
+      <a href="index.html#contact">Contact</a>
+
+      <!-- “More” keeps desktop ONE-LINE even with many links -->
+      <details class="nav-more">
+        <summary>More</summary>
+        <div class="nav-more-menu">
+          <a href="companies.html">For Companies</a>
+          <a href="workers.html">For Workers</a>
+          <a href="process.html">Process</a>
+          <a href="dashboard.html">Dashboard</a>
+          <a href="insights.html">Insights</a>
+          <a href="case-studies.html">Case Studies</a>
+        </div>
+      </details>
+
+      <a class="nav-cta" href="support.html">Contact Page</a>
+    </nav>
+
+    <!-- Right-side actions (language + theme + hamburger) -->
+    <div class="header-actions">
+      <button class="icon-btn" id="langBtn" aria-haspopup="listbox" aria-expanded="false">
+        EN <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+      </button>
+
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode" title="Toggle theme">
+        <i class="fa-solid fa-gear" aria-hidden="true"></i>
+      </button>
+
+      <!-- Hamburger is now NEXT to language/theme (not in the middle) -->
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="Toggle menu">
+        <span class="nav-toggle-bars"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <h1>Insights</h1>
+        <p>Short, practical notes on staffing clarity, reliability, and how to reduce hiring uncertainty.</p>
+
+        <div class="page-actions">
+          <a class="btn btn-primary" href="support.html">Ask a question</a>
+          <a class="btn btn-ghost" href="index.html">Back to Home</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-muted">
+      <div class="container">
+        <div class="section-head">
+          <h2>Latest posts</h2>
+          <p>No filler. Just high-signal guidance.</p>
+        </div>
+
+        <div class="post-grid">
+          <article class="post-card">
+            <div class="post-meta">
+              <span class="badge"><i class="fa-solid fa-shield"></i> Trust</span>
+              <span>4 min</span>
+            </div>
+            <h3>What “vetted” should mean (and what it shouldn’t)</h3>
+            <p>How to avoid empty promises and define verification in a way teams can trust.</p>
+          </article>
+
+          <article class="post-card">
+            <div class="post-meta">
+              <span class="badge"><i class="fa-solid fa-bolt"></i> Speed</span>
+              <span>3 min</span>
+            </div>
+            <h3>Fast staffing without cutting safety</h3>
+            <p>How disciplined intake and expectations reduce delay more than “rush hiring”.</p>
+          </article>
+
+          <article class="post-card">
+            <div class="post-meta">
+              <span class="badge"><i class="fa-solid fa-people-group"></i> Fit</span>
+              <span>5 min</span>
+            </div>
+            <h3>Why “fit” beats “availability” long-term</h3>
+            <p>A practical framework to align readiness, onboarding clarity, and role success.</p>
+          </article>
+        </div>
+
+        <div class="cta-inline">
+          <a class="btn btn-primary" href="support.html">Contact us</a>
+          <a class="btn btn-ghost" href="case-studies.html">See case studies</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> NippuKoodi. All rights reserved.</p>
+      <div class="footer-links" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="blog.html" aria-current="page">Insights</a>
+        <a href="case-studies.html">Case Studies</a>
+        <a href="support.html">Contact Page</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
